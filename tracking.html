@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- ===================== CHART.JS ==================== -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/Gympossible _ Snapchat 1.png" alt="Logo">
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="tracking.html" class="header_active">Tracking</a></li>
+                        <li><a href="subscription.html">Subscriptions</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="header_part_2_bottom" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Programs">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Joey Nicotra.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information</a></li>
+                        <li><a href="myprogram.html">My Program</a></li>
+                        <li><a href="account.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h2>Program Notification Messages</h2>
+                    <p>1.New program Available <br>
+                        New program Alert!  <br>
+                        Advanced fitneswellness Techniques” is now live. Start learning the latest in worldwide  and user flows today.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== TRACKING SECTION 1 ==================== -->
+    <div class="tracking_section_1_container">
+        <div class="weekly_progress_container tracking_section_1_content">
+            <div class="tracking_section_1_part_1">
+                <h2>Weekly progress tracking</h2>
+                <img src="assets/Stay on track with your fitness journey! ✨ This… 2.png" alt="Tracking Image">
+            </div>
+            <div class="tracking_section_1_part_2">
+                <div>
+                    <input type="radio" class="open-daily-works-container">
+                    <label>Daily Guided Workouts</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio"  class="open-nutrition-container">
+                    <label>Nutrition & Meal Plans</label>
+                </div>
+            </div>
+            <div class="tracking_section_1_part_3">
+                <div></div>
+                <div>
+                    <input type="radio" class="trackking-input-active open-weekly-progress-container">
+                    <label>Weekly Progress Tracking</label>
+                </div>
+                <div></div>
+            </div>
+            <div class="tracking_section_1_part_4">
+                <div>
+                    <input type="radio" class="open-motivational-container">
+                    <label>Motivational Challenges</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio" class="open-expert-tip-container">
+                    <label>Expert Tips & Coaching</label>
+                </div>
+            </div>
+        </div>
+        <div class="daily_works_container tracking_section_1_content">
+            <div class="tracking_section_1_part_1">
+                <h2>Daily works</h2>
+                <img src="assets/Se você está procurando uma maneira de melhorar… 1.png" alt="Tracking Image">
+            </div>
+            <div class="tracking_section_1_part_2">
+                <div>
+                    <input type="radio" class="open-weekly-progress-container">
+                    <label>Weekly Progress Tracking</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio"  class="open-nutrition-container">
+                    <label>Nutrition & Meal Plans</label>
+                </div>
+            </div>
+            <div class="tracking_section_1_part_3">
+                <div></div>
+                <div>
+                    <input type="radio" class="trackking-input-active open-daily-works-container">
+                    <label>Daily Guided Workouts</label>
+                </div>
+                <div></div>
+            </div>
+            <div class="tracking_section_1_part_4">
+                <div>
+                    <input type="radio" class="open-motivational-container">
+                    <label>Motivational Challenges</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio" class="open-expert-tip-container">
+                    <label>Expert Tips & Coaching</label>
+                </div>
+            </div>
+        </div>
+        <div class="nutrition_container tracking_section_1_content">
+            <div class="tracking_section_1_part_1">
+                <h2>Nutrition and meals</h2>
+                <img src="assets/dc07fc80-27a5-493a-a712-56e251d3cbb6 1.png" alt="Tracking Image">
+            </div>
+            <div class="tracking_section_1_part_2">
+                <div>
+                    <input type="radio" class="open-weekly-progress-container">
+                    <label>Weekly Progress Tracking</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio"  class="open-daily-works-container">
+                    <label>Daily Guided Workouts</label>
+                </div>
+            </div>
+            <div class="tracking_section_1_part_3">
+                <div></div>
+                <div>
+                    <input type="radio" class="trackking-input-active open-nutrition-container">
+                    <label>Nutrition & Meal Plans</label>
+                </div>
+                <div></div>
+            </div>
+            <div class="tracking_section_1_part_4">
+                <div>
+                    <input type="radio" class="open-motivational-container">
+                    <label>Motivational Challenges</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio" class="open-expert-tip-container">
+                    <label>Expert Tips & Coaching</label>
+                </div>
+            </div>
+        </div>
+        <div class="motivational_container tracking_section_1_content">
+            <div class="tracking_section_1_part_1">
+                <h2>Motivational challenges</h2>
+                <img src="assets/The Reward of Resilience_ The Journey to Achieving… 1.png" alt="Tracking Image">
+            </div>
+            <div class="tracking_section_1_part_2">
+                <div>
+                    <input type="radio" class="open-weekly-progress-container">
+                    <label>Weekly Progress Tracking</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio"  class="open-nutrition-container">
+                    <label>Nutrition & Meal Plans</label>
+                </div>
+            </div>
+            <div class="tracking_section_1_part_3">
+                <div></div>
+                <div>
+                    <input type="radio" class="trackking-input-active open-motivational-container">
+                    <label>Motivational Challenges</label>
+                </div>
+                <div></div>
+            </div>
+            <div class="tracking_section_1_part_4">
+                <div>
+                    <input type="radio" class="open-daily-works-container">
+                    <label>Daily Guided Workouts</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio" class="open-expert-tip-container">
+                    <label>Expert Tips & Coaching</label>
+                </div>
+            </div>
+        </div>
+        <div class="expert_tip_container tracking_section_1_content">
+            <div class="tracking_section_1_part_1">
+                <h2>Expert tips and coaching</h2>
+                <img src="assets/What to do when you're offered a promotion without a raise 1.png" alt="Tracking Image">
+            </div>
+            <div class="tracking_section_1_part_2">
+                <div>
+                    <input type="radio" class="open-weekly-progress-container">
+                    <label>Weekly Progress Tracking</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio"  class="open-nutrition-container">
+                    <label>Nutrition & Meal Plans</label>
+                </div>
+            </div>
+            <div class="tracking_section_1_part_3">
+                <div></div>
+                <div>
+                    <input type="radio" class="trackking-input-active open-expert-tip-container">
+                    <label>Expert Tips & Coaching</label>
+                </div>
+                <div></div>
+            </div>
+            <div class="tracking_section_1_part_4">
+                <div>
+                    <input type="radio" class="open-motivational-container">
+                    <label>Motivational Challenges</label>
+                </div>
+                <div></div>
+                <div>
+                    <input type="radio" class="open-daily-works-container">
+                    <label>Daily Guided Workouts</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== TRACKING SECTION 2 ==================== -->
+    <div class="tracking_section_2_container">
+        <div class="tracking_section_2_left">
+            <h2>Weekly Progress Tracking</h2>
+            <div>
+                <h3>Initial Assessment & Goal Setting</h3>
+                <p><i class="fa-solid fa-check"></i>Baseline fitness test (strength, endurance, flexibility)</p>
+                <p><i class="fa-solid fa-check"></i>Body measurements (weight, BMI, waist/hip ratio)</p>
+                <p><i class="fa-solid fa-check"></i>Personalized goal setup (e.g., lose 5kg in 4 weeks)</p>
+            </div>
+            <div>
+                <h3>Performance Milestones</h3>
+                <p><i class="fa-solid fa-check"></i>7-day streaks</p>
+                <p><i class="fa-solid fa-check"></i>New personal records (e.g., 30-min HIIT without stopping)</p>
+                <p><i class="fa-solid fa-check"></i>Nutrition adherence for 5 consecutive days</p>
+            </div>
+        </div>
+        <div class="tracking_section_2_right">
+            <div class="weekly_progress_container">
+                <h2>WEEKLY PROGRESS</h2>
+                <div class="tracking_section_2_progress_cards">
+                    <div class="tracking_section_2_card">
+                        <img src="assets/weight.png">
+                        <p>Weight</p>
+                        <h3>-0.4 kg</h3>
+                    </div>
+                    <div class="tracking_section_2_card">
+                        <img src="assets/workkout.png">
+                        <p>Workouts</p>
+                        <h3>5/7</h3>
+                    </div>
+                    <div class="tracking_section_2_card">
+                        <img src="assets/steps.png">
+                        <p>Steps</p>
+                        <h3>56,700</h3>
+                    </div>
+                    <div class="tracking_section_2_card">
+                        <img src="assets/calories.png">
+                        <p>Calories</p>
+                        <h3>12,320</h3>
+                    </div>
+                </div>
+                <canvas id="weeklyChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_part_1">
+                <img src="assets/Gympossible _ Snapchat 1.png" alt="Logo">
+            </div>
+            <div class="footer_top_part_2">
+                <h2>About Us</h2>
+                <ul>
+                    <p>Who We Are</p>
+                    <p>Our Mission</p>
+                    <p>How It Works</p>
+                    <p>Success</p>
+                    <p>Courses</p>
+                </ul>
+            </div>
+            <div class="footer_top_part_3">
+                <h2>Quick Links</h2>
+                <p>Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+            <div class="footer_top_part_4">
+                <h2>Feature</h2>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+            <div class="footer_top_part_5">
+                <h2>Contact & Social</h2>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+            <div class="footer_top_part_6">
+                <img src="assets/Gympossible _ Snapchat 2.png" alt="Footer Image 2">
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <div></div>
+            <div class="footer_bottom_part_2">
+                <p>© 2025 Fitness center. All rights reserved.</p>
+                <h3>Terms & Conditions | Privacy Policy</h3>
+            </div>
+            <div class="footer_bottom_part_3">
+                <h2>Follow Us On :</h2>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-google"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== JS ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
